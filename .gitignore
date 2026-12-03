@@ -1,0 +1,14 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+.terraform.tfstate.lock.info
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+/frontend/js/config.js
+*.zip
